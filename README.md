@@ -1,4 +1,4 @@
-# EXPLORATORY-DATA-ANALYSIS
+#CodeAlpha_ EXPLORATORY-DATA-ANALYSIS
 import pandas as pd
 df = pd.read_csv('/content/fifa_eda.csv.zip', compression='zip')
 print('FIFA dataset loaded successfully. Displaying the first 5 rows:')
